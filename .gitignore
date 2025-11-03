@@ -1,0 +1,13 @@
+# Logs and backups
+*.log
+*.zip
+*.tar.gz
+
+# System files
+Thumbs.db
+*.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*.bak
