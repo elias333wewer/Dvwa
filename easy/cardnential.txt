@@ -1,0 +1,17 @@
+## 🔐 Security Finding: Default Credentials Discovered During Web Enumeration
+
+While performing authentication testing on the target web application, I discovered that the admin panel was accessible using default credentials.
+
+### 🔎 Discovery Context
+- **Target Endpoint:** `/admin` login page
+- **Method Used:** Manual credential testing via browser and `curl`
+- **Credentials Tested:**
+  - `admin:admin`
+  - `password:password`
+- **Result:** Successful login with full access to the admin dashboard
+
+### 🧪 Proof of Concept
+```bash
+curl -X POST http://<target-ip>/login \
+  -d "username=admin&password=admin" \
+  -H "Content-Type: application/x-www-form-urlencoded"

@@ -1,0 +1,7 @@
+## 🌐 Network Enumeration – Nmap Scan
+
+During initial reconnaissance, I performed a service and version scan using Nmap to identify open ports and running services across the subnet.
+
+### 🔎 Command Used
+```bash
+sudo nmap -sC -sV <target-ip>/24
